@@ -1,0 +1,1 @@
+# practicing_loops_and_ternary_operator
